@@ -1,10 +1,4 @@
 * [SI - Sistemas Informáticos](/docsify-balmis/SI/)
-* [Tema 1](/docsify-balmis/SI/tema1.md)
-  * [Actividad 1.1](/docsify-balmis/SI/act1.1.md)
-  * [Actividad 1.2](/docsify-balmis/SI/act1.2.md)
-* [Tema 2](/docsify-balmis/SI/tema2.md)
-  * [Actividad 2.1](/docsify-balmis/SI/act2.1.md)
-  * [Actividad 2.2](/docsify-balmis/SI/act2.2.md)
-* [Tema 3](/docsify-balmis/SI/tema3.md)
-  * [Actividad 3.1](/docsify-balmis/SI/act3.1.md)
-  * [Actividad 3.2](/docsify-balmis/SI/act3.2.md)
+* Alex
+  * UT2
+    * [A251 - hash verification](/docsify-balmis/SI/b/alex/ut2/A251%20-%20hash%20verification.md)

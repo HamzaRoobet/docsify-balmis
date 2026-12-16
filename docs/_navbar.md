@@ -1,6 +1,3 @@
 * [Inicio](/docsify-balmis/)
-* [ED](/docsify-balmis/ED/)
 * [SI](/docsify-balmis/SI/)
-* [LM](/docsify-balmis/LM/)
-* [BDD](/docsify-balmis/BDD/)
-* [PROG](/docsify-balmis/PROG/)
+
